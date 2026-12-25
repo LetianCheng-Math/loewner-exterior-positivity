@@ -1,0 +1,27 @@
+kind	query	observed_utc	reported	returned	incomplete
+code	"exterior of a convex curve" "infinity" in:file	Fri, 25 Dec 2026 12:58:21 GMT	1	1	False
+code	"Loewner" "biharmonic" extension:md in:file	Fri, 25 Dec 2026 12:58:22 GMT	12	12	False
+code	"Löwner" "biharmonic" extension:tex in:file	Fri, 25 Dec 2026 12:58:22 GMT	0	0	False
+code	"convex hole" "biaxial" in:file	Fri, 25 Dec 2026 12:58:23 GMT	0	0	False
+repositories	"clamped plate" "positivity" in:readme is:public	Fri, 25 Dec 2026 12:58:24 GMT	37	37	False
+repositories	"biharmonic" "Hadamard" in:readme is:public	Fri, 25 Dec 2026 12:58:25 GMT	15	14	False
+code	"pole at infinity" "clamped plate" in:file	Fri, 25 Dec 2026 12:58:27 GMT	1	1	False
+code	"Loewner’s conjecture" "Green" in:file	Fri, 25 Dec 2026 12:58:27 GMT	0	0	False
+code	"Loewner" "biharmonic" "pole" in:file	Fri, 25 Dec 2026 12:49:20 GMT	99	99	False
+code	"Loewner" "biharmonic" "conjecture" extension:tex in:file	Fri, 25 Dec 2026 12:49:20 GMT	2	2	False
+code	"Loewner" "exterior" "clamped plate" in:file	Fri, 25 Dec 2026 12:49:22 GMT	3	3	False
+repositories	"biharmonic" "Loewner" in:readme is:public	Fri, 25 Dec 2026 12:49:22 GMT	1	1	False
+issues	in:title,body "biharmonic" "Loewner" "convex" is:public	Fri, 25 Dec 2026 12:49:23 GMT	0	0	False
+code	"On generation of solutions of the biharmonic" in:file	Fri, 25 Dec 2026 12:49:23 GMT	1	1	False
+code	"10.2140/pjm.1953.3.417" in:file	Fri, 25 Dec 2026 12:49:24 GMT	0	0	False
+code	"pole at infinity" "biharmonic" in:file	Fri, 25 Dec 2026 12:49:25 GMT	8	8	False
+code	"biharmonic capacity" "Maz" in:file	Fri, 25 Dec 2026 13:01:30 GMT	0	0	False
+code	"capacitary potential" "Maz" "biharmonic" extension:tex in:file	Fri, 25 Dec 2026 13:01:30 GMT	0	0	False
+code	"biharmonic capacitary" in:file	Fri, 25 Dec 2026 13:01:30 GMT	0	0	False
+code	"polyharmonic capacity" "Problem 34" in:file	Fri, 25 Dec 2026 13:01:31 GMT	0	0	False
+repositories	"polyharmonic capacity" in:readme is:public	Fri, 25 Dec 2026 13:01:31 GMT	0	0	False
+repositories	"biharmonic capacity" in:readme is:public	Fri, 25 Dec 2026 13:01:32 GMT	0	0	False
+code	"biharmonic" "convex" repo:miracleyacchi-lab/open-math-research in:file	Fri, 25 Dec 2026 13:01:32 GMT	1	1	False
+code	"Loewner" repo:miracleyacchi-lab/open-math-research in:file	Fri, 25 Dec 2026 13:01:33 GMT	57	57	False
+code	"Loewner" "biharmonic" extension:lean in:file	Fri, 25 Dec 2026 13:01:35 GMT	4	4	False
+code	"biharmonic" "clamped" "hole" extension:tex in:file	Fri, 25 Dec 2026 13:01:35 GMT	30	30	False

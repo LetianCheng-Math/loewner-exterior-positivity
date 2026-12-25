@@ -1,0 +1,232 @@
+\input{style}
+\newcommand{\Om}{\Omega}
+\newcommand{\supp}{\sigma}
+\renewcommand{\arraystretch}{1.36}
+\begin{document}
+\color{ink}
+\headline{Exterior positivity for the clamped plate\\and a conjecture of Loewner}
+
+\textbf{Abstract.}
+We prove that the biharmonic Green function with pole at infinity is strictly positive outside every planar convex body. This answers a question of Charles Loewner from 1953. The key observation is that a first boundary zero of the Laplacian would violate the Hopf lemma for an auxiliary harmonic function introduced by Loewner. The proof works in every dimension. For a compact convex set of positive biharmonic capacity in dimension at least five, the capacitary potential is strictly between zero and one off the set, with strictly negative Laplacian.
+
+\section{Which side of the curve?}
+A plate clamped along its edge has zero displacement and zero slope there. Its Green function can change sign even inside a smooth convex oval \cite[Remark~6.4]{GGS}. Loewner asked a different question \cite[p.~433]{L}. Place the clamp along a convex closed curve, take the \emph{exterior}, and put the pole at infinity. Does the response stay positive everywhere?
+
+Let $K\subset\R^d$ be a compact convex body with nonempty interior, $d\ge2$, and $\Om=\R^d\setminus K$. Write $\Gamma$ for the clamped biharmonic function with pole at infinity defined in Section~2. In the plane the singular term is $-\log |x|$, with the regular part understood by inversion as in \cite[pp.~419, 426]{L}. We use $\Delta=\sum_i\partial_i^2$.
+
+\begin{theorem}\label{thm:main}
+At every $x\in\Om$,
+\begin{equation}\label{eq:main}
+ \Gamma(x)>0,\qquad h(x):=\Delta\Gamma(x)>0,\qquad
+ x-\frac{2\nabla\Gamma(x)}{h(x)}\in K.
+\end{equation}
+In particular, if $p\in\partial K$ and $n$ is any outward unit support normal at $p$, then
+\begin{equation}\label{eq:ray}
+ \frac{d}{ds}\Gamma(p+sn)\ \ge\ \frac{s}{2}\,h(p+sn)>0\qquad(s>0).
+\end{equation}
+\end{theorem}
+
+\begin{center}
+\includegraphics[width=.99\linewidth]{tmp/pdfs/support.pdf}
+\end{center}
+{\small\textbf{Figure 1.} The signed distance $m(z)=n\cdot(z-p)$ is nonpositive on $K$. It equals $s$ on the ray at the indicated point $x$. The nearest point of $K$ supplies such a ray for every exterior point.}
+
+\medskip
+Loewner proved the planar equivalence between positivity of $\Gamma$ and positivity of $h$ \cite[Theorem~3]{L}. The new step uses his harmonic function \cite[Eq.~(50)]{L} \emph{at the point of support} to keep $h$ positive as the body is deformed.
+
+\newpage
+\section{The pole at infinity}
+Translate an interior point of $K$ to $0$. Set $I(x)=x/|x|^2$ and $D=I(\Om)\cup\{0\}$. This is a bounded domain containing a ball about zero. Let $\rho=|y|$. Use the radial singularities below.
+\[
+\begin{array}{c|cccc}
+ d & 2&3&4&\ge5\\ \hline
+ P_d(\rho)&\rho^2\log\rho&-\rho&-\log\rho&\rho^{4-d}
+\end{array}
+\]
+In each case $\Delta^2P_d=c_d\delta_0$, $c_d>0$, by the radial Laplacian and the flux at zero. Choose $\chi\in C^\infty_c(D)$ equal to one near zero. There is a unique
+\begin{equation}\label{eq:inverse}
+ u=\chi P_d+w,\quad w\in H^2_0(D),\qquad
+ \Delta^2w=f:=c_d\delta_0-\Delta^2(\chi P_d)\in C^\infty_c(D).
+\end{equation}
+Indeed, $H^2_0$ is the closure of compactly supported smooth functions, and
+$\int_D\Delta w\,\Delta v$ is coercive there. Integration by parts gives
+$\|\Delta v\|_2=\|D^2v\|_2$ and Poincar\'e controls the lower derivatives. Apply the Riesz representation theorem to the functional $v\mapsto\int_D fv$. Changing the cutoff changes the splitting by a compactly supported smooth function, hence leaves $u$ unchanged.
+
+Define the exterior function by the biharmonic Kelvin transform
+\begin{equation}\label{eq:kelvin}
+ \Gamma(x)=r^{4-d}u(Ix),\qquad r=|x|.
+\end{equation}
+Write $E=\rho\partial_\rho$ and $Q(z)=z(z+d-2)+\Delta_{\mathbb S^{d-1}}$. Applying $\Delta_x$ to $r^k v(Ix)$ gives $r^{k-2}(Q(k-E)v)(Ix)$ by the polar Laplacian. Since $Q(z)=Q(2-d-z)$, the two factors for $k=4-d$ and $2-d$ are $Q(E-2)$ and $Q(E)$. Thus
+\[
+ \Delta^2\!\left(r^{4-d}v(Ix)\right)=r^{-d-4}(\Delta^2v)(Ix).
+\]
+Thus $\Delta^2\Gamma=0$ in $\Om$. Its extension by zero across $K$ is locally $H^2$ near the boundary, by the same property of $w$ and the smooth change of variables there. For smooth $K$, clamped boundary regularity gives $\Gamma=\nabla\Gamma=0$ on $\partial K$ and smoothness up to the boundary. In the plane this construction is exactly Loewner's normalization. Inversion $1/z$ differs from $I$ by a reflection.
+
+\subsection{What the maximum principle needs at infinity}
+Interior regularity gives $u=P_d+w$ near $0$ with $w$ smooth and biharmonic there. Write $a=w(0)$ and $b=\nabla w(0)$. Taylor expansion gives
+\[
+\begin{array}{c|l|l}
+ d &\Gamma & h=\Delta\Gamma\\ \hline
+ 2& ar^2+b\cdot x-\log r+O(1)&4a+O(r^{-2})\\
+ 3& ar-1+b\cdot x/r+O(r^{-1})&2a/r+O(r^{-2})\\
+ 4&\log r+a+O(r^{-1})&2/r^2+O(r^{-3})\\
+ \ge5&1+ar^{4-d}+O(r^{3-d})&2(4-d)ar^{2-d}+O(r^{1-d}).
+\end{array}
+\]
+Each spatial derivative through order two lowers the power in the $\Gamma$ remainder by one. This follows by retaining the constant and linear terms of $w$ and writing the rest as $\sum y_i y_j w_{ij}^*(y)$ with smooth coefficients. In dimensions two and three, $P_d$ is locally $H^2$ and $c_d=8\pi$. Testing the equation for $u\in H^2_0(D)$ against $u$ gives $8\pi a=\|\Delta u\|_2^2>0$, since point evaluation is continuous and the source is nonzero.
+
+\newpage
+\section{The boundary cannot acquire a first zero}
+Assume in this section that $K$ is smooth. For a unit vector $n$, let $\supp_K(n)=\max_{q\in K}n\cdot q$. Set
+\begin{equation}\label{eq:V}
+ m(x)=n\cdot x-\supp_K(n),\qquad V_n=m h-2\partial_n\Gamma .
+\end{equation}
+Here $n$ is a \emph{constant} direction. Both $h$ and $V_n$ are harmonic, since $\Delta(m h)=2\partial_n h$. In dimension two they are bounded at infinity. In particular, the terms $4a\,n\cdot x$ in \eqref{eq:V} cancel. By inversion they extend harmonically across infinity. In higher dimensions both tend to zero. For $d=3$ the order-one terms $2a\,n\cdot x/r$ cancel.
+
+Consequently either function, if nonpositive on $\partial K$, is nonpositive in $\Om$. In the plane apply the maximum principle on $D$ after removing the singularity at zero. For $d\ge3$ apply it on large truncated domains and let the outer radius tend to infinity. The reversed inequalities hold as well.
+
+\begin{lemma}\label{lem:hopf}
+If $h\ge0$ on $\partial K$, then $h>0$ on $\partial K$ and in $\Om$, and $V_n\le0$ in $\Om$ for every unit vector $n$.
+\end{lemma}
+\begin{proof}
+The maximum principle gives $h\ge0$ throughout $\Om$. It cannot vanish identically. Otherwise the zero extension of $\Gamma$ would be harmonic on $\R^d$, since it is locally $H^2$ and its Laplacian vanishes almost everywhere. It vanishes on the interior of $K$, contradicting the expansion at infinity. Hence $h>0$ in $\Om$. On $\partial K$ one has $V_n=m h\le0$ by clamping and support. Thus $V_n\le0$ in $\Om$.
+
+Suppose $h(p)=0$ at a boundary point. Choose $n$ to be the normal there pointing \emph{from $K$ into $\Om$}. At every point $q$ of the contact face $\{m=0\}\cap K$ the same $n$ is normal. Differentiating $\nabla\Gamma=0$ along the boundary shows that the Hessian annihilates every tangent vector. Its trace is $h(q)$, so
+\begin{equation}\label{eq:deriv}
+ D^2\Gamma(q)=h(q)n\otimes n,\qquad
+ \partial_n V_n(q)=h(q)-2\partial_{nn}\Gamma(q)=-h(q).
+\end{equation}
+If $V_n$ were constant it would be zero since $V_n(p)=0$. Then $m h=0$ on the boundary forces $h=0$ off the face, and \eqref{eq:deriv} forces $h=0$ on the face. The maximum principle would give $h\equiv0$, already excluded.
+
+Now $V_n$ is nonconstant and attains its maximum $0$ at $p$. The ball centered at $p+\epsilon n$ with radius $\epsilon$ lies in $\Om$ and touches $p$. The Hopf boundary point lemma gives $\partial_n V_n(p)<0$ in the direction \emph{into} $\Om$. But \eqref{eq:deriv} gives zero.
+\end{proof}
+
+\subsection{Starting at the unit ball}
+For the unit ball the inverted solution is
+$u(\rho)=P_d(\rho)-P_d(1)+(1-\rho^2)P_d'(1)/2$.
+It has the required singularity and both clamped traces vanish. Applying \eqref{eq:kelvin} gives
+\[
+\begin{array}{c|l|l}
+ d& \Gamma(r),\quad r>1 & h(r)\\ \hline
+ 2 &(r^2-1)/2-\log r&2\\
+ 3 &(r+r^{-1})/2-1&1/r\\
+ 4 &\log r+(r^{-2}-1)/2&2r^{-2}\\
+ \ge5 &1-(d-2)r^{4-d}/2+(d-4)r^{2-d}/2 &(d-4)(d-2)r^{2-d}
+\end{array}
+\]
+In particular the boundary minimum of $h$ starts strictly positive. In each dimension one can also read off the geometric identity
+$x-2\nabla\Gamma/h=x/|x|^2$ for the unit ball.
+
+\newpage
+\section{Continuation and passage to arbitrary convex bodies}
+\subsection{Continuity on a moving boundary}
+For a smooth body containing $0$ in its interior let $g(x)=\inf\{\lambda>0:x\in\lambda K\}$. This convex, positively homogeneous function is smooth away from $0$. Indeed each ray meets the boundary transversely, since a supporting plane has positive distance from the origin. Deform the unit ball into $K$ using
+\[
+ K_t=\{x:(1-t)|x|+tg(x)\le1\},\qquad 0\le t\le1 .
+\]
+All bodies are smooth and convex. In direction $\theta$ the inverted domain $D_t$ has radius $R_t(\theta)=1-t+tg(\theta)$. These radii have a common positive lower bound. In \eqref{eq:inverse} choose one cutoff supported strictly inside that bound for all $t$.
+
+Fix $s\in[0,1]$. Smooth diffeomorphisms $F_t:D_s\to D_t$ for $t$ near $s$ are obtained by replacing the radius $\rho$ by
+$\rho+\eta(\rho)(R_t(\theta)-R_s(\theta))$.
+Here $\eta$ vanishes on a central ball containing the cutoff and equals one near all the radial endpoints. The radial derivative is positive for $t$ close to $s$, and $F_t\to\mathrm{id}$ smoothly up to the boundary.
+
+Choose $p>d$. Conjugate $\Delta^2$ by $F_t$ to obtain bounded operators
+\[
+ A_t v=\big[\Delta^2(v\circ F_t^{-1})\big]\circ F_t,\qquad
+ A_t: W^{4,p}(D_s)\cap W^{2,p}_0(D_s)\longrightarrow L^p(D_s).
+\]
+Zero value and zero gradient are invariant under pullback, and the coefficients converge uniformly through the orders used here, so $A_t\to A_s$ in operator norm. On a smooth domain $A_s$ is an isomorphism by clamped Dirichlet regularity \cite[Corollary~2.21]{GGS}. The kernel is zero by the energy identity. The inverse therefore varies continuously by the Neumann series. Since $w_t\circ F_t=A_t^{-1}(f\circ F_t)$, Sobolev embedding gives convergence in $C^2$. Transforming back near the boundary proves continuity of $t\mapsto\min_{\partial K_t}\Delta\Gamma_t$ by compactness of the sphere.
+
+A first zero of this minimum would contradict Lemma~\ref{lem:hopf}. Thus $h>0$ throughout the exterior and on the boundary of every smooth body. By \eqref{eq:V}, $V_n\le0$ for all $n$ gives the inclusion in \eqref{eq:main} by intersection of supporting half-spaces. Taking the scalar product with a supporting normal gives \eqref{eq:ray}. Every $x$ outside $K$ is $p+sn$ for its nearest point $p\in K$ and $n=(x-p)/|x-p|$. Integration from the clamp gives $\Gamma(x)>0$.
+
+\subsection{No boundary regularity assumption}
+Choose smooth convex bodies $K_j\supset K$ converging in Hausdorff distance. For example convolve $g$ with a smooth approximate identity on the rotation group, average with a vanishing positive multiple of $|x|$, and divide by $1+\epsilon_j$, where $\epsilon_j\downarrow0$ bounds the relative error on the sphere. The resulting convex homogeneous functions are smooth away from zero and bounded above by $g$.
+
+
+Use the unit sublevel sets as $K_j$. Then $D_j\subset D$ and every compact subset of $D$ lies in $D_j$ eventually. With one cutoff in \eqref{eq:inverse}, extend the regular corrections by zero. The function $w_j$ is the orthogonal projection of $w$ onto $H^2_0(D_j)\subset H^2_0(D)$ in the $\Delta$ inner product. Consequently
+\[
+ \|\Delta(w-w_j)\|_2=\inf_{v\in H^2_0(D_j)}\|\Delta(w-v)\|_2\longrightarrow0,
+\]
+since each test function in $C_c^\infty(D)$ is eventually admissible. The difference is biharmonic on $D_j$. Interior estimates now give smooth local convergence in $D$, and hence $\Gamma_j\to\Gamma$ smoothly on compact subsets of $\Om$.
+
+It follows that $\Gamma\ge0$, $h\ge0$ and $V_n\le0$ for each fixed $n$, since support functions converge uniformly. Again $h\not\equiv0$ by the zero extension argument in Lemma~\ref{lem:hopf} (the boundary has Lebesgue measure zero), so $h>0$. The inclusion and \eqref{eq:ray} follow as before. At $x=p+sn$ compare the values at $s$ and $s/2$. The derivative is positive and the latter value is nonnegative. This proves Theorem~\ref{thm:main} without any pointwise trace assertion at corners. \hfill$\square$
+
+\newpage
+\subsection{Classical clamping in the plane}
+For $d=2$ the zero extension is actually $C^1$ across $\partial K$. Let $\delta=\operatorname{dist}(x,K)$ and let $p$ be nearest to $x$. Put $B=B_{2\delta}(p)$. For small $\delta$, $K$ occupies a fixed positive fraction of $B$ by convexity and a fixed inscribed disk. The interior estimate on $B_{\delta/2}(x)$ followed by Poincar\'e on $B$ twice (both $\Gamma$ and $\nabla\Gamma$ vanish on $K$) gives
+\[
+ \delta^{-1}|\Gamma(x)|+|\nabla\Gamma(x)|
+ \le C\delta^{-2}\|\Gamma\|_{L^2(B)}
+ \le C\|D^2\Gamma\|_{L^2(B)}=o(1)
+\]
+by absolute continuity of the integral. Thus even at a corner the derivative exists and is zero.
+
+\section{A sharp range for biharmonic capacitary potentials}
+For $d\ge5$ let $\mathcal H$ be the completion of $C_c^\infty(\R^d)$ in the norm $\|\Delta v\|_2$. For a compact set $F$ let $\mathcal A_F$ be the closure in $\mathcal H$ of the test functions equal to one in a neighborhood of $F$. Let $U_F$ be its unique element of least norm and $\mathrm{cap}_2(F)=\|\Delta U_F\|_2^2$. This is the equality constraint used in \cite[Problem~34]{M}. Subtracting a fixed admissible test identifies $\mathcal A_F$ with a translate of the closure of $C_c^\infty(\R^d\setminus F)$.
+
+\begin{corollary}\label{cor:cap}
+If $F$ is compact and convex with $\mathrm{cap}_2(F)>0$, then everywhere off $F$,
+\[
+ 0<U_F<1,\qquad -\Delta U_F>0,\qquad x+\frac{2\nabla U_F}{-\Delta U_F}\in F .
+\]
+The two constants in the range are sharp, even for balls.
+\end{corollary}
+\begin{proof}
+First take a smooth convex body $K$. Extend $U=1-\Gamma$ by one on $K$. It belongs to $\mathcal A_K$. Indeed, cutting off at radii $R,2R$ costs $O(R^{4-d})$ in squared norm by the expansion in Section~2, with cutoff derivatives of size $O(R^{-j})$ at order $j=1,2$. Subtract a fixed test function equal to one near $K$ from the truncated $U$. The difference is compactly supported with both clamped traces zero, hence is approximable in $H^2$ by tests supported off $K$. Adding back the fixed function proves the assertion. Biharmonicity off $K$ gives orthogonality to all such variations, so $U=U_K$. Theorem~\ref{thm:main} now applies. In particular,
+\[
+ \partial_n U(p+sn)\le -\tfrac{s}{2}(-\Delta U)(p+sn)<0,\qquad s>0.
+\]
+On each outward ray $U$ decreases strictly to zero, giving the lower bound. For the ball the endpoint limits are one and zero.
+
+For general $F$, approximate from outside by smooth convex bodies $K_j$ as above, first thickening $F$ by balls of radii tending to zero if needed. We have $\mathcal A_{K_j}\subset\mathcal A_F$, and each defining test for $\mathcal A_F$ belongs to $\mathcal A_{K_j}$ eventually. Thus $\|U_{K_j}\|_{\mathcal H}\to\|U_F\|_{\mathcal H}$. Orthogonality to $\mathcal A_F-U_F$ gives
+\[
+ \|U_{K_j}-U_F\|_{\mathcal H}^2=\|U_{K_j}\|_{\mathcal H}^2-\|U_F\|_{\mathcal H}^2\longrightarrow0 .
+\]
+
+
+The Sobolev inequality $\mathcal H\hookrightarrow L^{2d/(d-4)}$ and biharmonic interior estimates give smooth convergence locally off $F$. Thus $0\le U_F\le1$ and $-\Delta U_F\ge0$ there. This harmonic function cannot vanish identically, since $\Delta U_F=0$ almost everywhere on $F$ ($U_F=1$ in its interior and the boundary is null), and the capacity is positive. The complement is connected, so $-\Delta U_F>0$. The inclusion passes to the limit and gives strict decrease on every outward normal ray as in \eqref{eq:ray}. Comparing with points on both sides along that ray makes both range inequalities strict.
+\end{proof}
+
+\subsection{Relation to Maz'ya's question}
+Maz'ya \cite[Section~5.13]{M} asked about extending $0<U_F<2$ for general compact sets of positive capacity to higher dimensions, including $d\ge8$ for the biharmonic case. Li \cite[Theorem~1.1]{Li} constructs finite unions of disjoint balls with $U_F(0)>2$ for $d\ge9$. Corollary~\ref{cor:cap} gives the sharp upper endpoint $1$ under convexity in every $d\ge5$. It makes no assertion for arbitrary compact sets or for orders above four.
+
+\newpage
+\section{An explicit test on eccentric ellipses}
+Let $0\le b<1$ and $z=\zeta+b/\zeta$, with $\zeta=t e^{i\theta}$, $t>1$. The map sends the exterior disk conformally onto the exterior of an ellipse of semiaxes $1+b$ and $1-b$. Writing $J=|1-b/\zeta^2|^2$, one finds
+\[
+ \Gamma(z)=\frac{t^2-1+b^2(1-t^{-2})}{2(1+b^2)}-\log t,\qquad
+ h(z)=\frac{2(1-b^2t^{-4})}{(1+b^2)J}.
+\]
+Indeed, both clamped traces vanish at $t=1$. The Laplacian in $z$ is $J^{-1}\Delta_\zeta$, giving the second formula. This is $2/(1+b^2)$ times the real part of $(1+b/\zeta^2)/(1-b/\zeta^2)$, hence harmonic. To check the pole, use $t^2-b^2/t^2=\operatorname{Re}(\overline z(\zeta-b/\zeta))$ and $\zeta=z+O(1/z)$ near infinity. Thus inversion leaves only the prescribed logarithmic singularity and a smooth remainder.
+
+For $X=z-2\nabla\Gamma/h$ the two normalized coordinates reduce to
+\[
+ \frac{X_1}{1+b}=\frac{t(1+b)}{t^2+b}\cos\theta,\qquad
+ \frac{X_2}{1-b}=\frac{t(1-b)}{t^2-b}\sin\theta .
+\]
+Both multipliers are less than one because $t^2\pm b-t(1\pm b)=(t-1)(t\mp b)>0$. This directly checks the geometric inclusion, even as the ellipse becomes arbitrarily thin. The accompanying symbolic checks are independent of the general proof.
+\begin{center}
+\includegraphics[width=.985\linewidth]{tmp/pdfs/ellipse.pdf}
+\end{center}
+{\small\textbf{Figure 2.} For $b=0.5$ and $t=1.3$, six sample points $z$ on the outer ellipse map to $X$ on the inner one. Each arrow is parallel to $-\nabla\Gamma(z)$. The shaded region is the original body.}
+
+\begingroup\small
+\begin{thebibliography}{GGS}
+\setlength\itemsep{3pt}
+\bibitem[GGS]{GGS}
+F.~Gazzola, H.-C.~Grunau and G.~Sweers.
+\href{https://doi.org/10.1007/978-3-642-12245-3}{\emph{Polyharmonic Boundary Value Problems}}.
+Lecture Notes in Mathematics 1991, Springer, 2010. See in particular
+\href{https://www.mi.uni-koeln.de/~gsweers/pdf/GGS.pdf\#page=60}{Corollary~2.21}.
+\bibitem[L]{L}
+C.~Loewner. \href{https://msp.org/pjm/1953/3-2/pjm-v3-n2-p11-p.pdf\#page=18}{On generation of solutions of the biharmonic equation in the plane by conformal mappings}.
+\emph{Pacific J. Math.} \textbf{3} (1953), 417--436.
+\bibitem[Li]{Li}
+H.~Li. \href{https://arxiv.org/abs/2611.39554}{Counterexamples for polyharmonic Dirichlet problems and $m$-harmonic capacity}.
+Preprint, arXiv:2611.39554, 2026.
+\bibitem[M]{M}
+V.~Maz'ya. \href{https://doi.org/10.1007/s00020-018-2460-8}{Seventy Five (Thousand) Unsolved Problems in Analysis and Partial Differential Equations}.
+\emph{Integral Equations Operator Theory} \textbf{90} (2018), Art.~25.
+\end{thebibliography}
+\endgroup
+\end{document}

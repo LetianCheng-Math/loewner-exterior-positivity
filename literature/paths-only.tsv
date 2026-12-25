@@ -1,0 +1,17 @@
+repository	branch	tip	observed_utc	files	matches
+miracleyacchi-lab/open-math-research	fix/lean-verification-stability-20261208	7c2b59b3605f0653963f95e7ded88415835d8d4e	2026-12-25T12:59:44.438019+00:00	7475	0
+miracleyacchi-lab/open-math-research	friedland-h2-ancestor-compact-20261214-35a1f60	db194e971c4168bfe518a5ab1865578b9015368d	2026-12-25T12:59:44.438019+00:00	14452	10
+miracleyacchi-lab/open-math-research	friedland-h2-integration-20261214	35a1f60d4703b052ee71912fd96b897ed020ad5f	2026-12-25T12:59:44.438019+00:00	14447	10
+miracleyacchi-lab/open-math-research	friedland-h2-official-first-steps-20261214	0dd306cedb4060900d0d6bdee56ea8a33971198e	2026-12-25T12:59:44.438019+00:00	14475	10
+miracleyacchi-lab/open-math-research	friedland-square-h2-weight-micro-20261215	f459fd7a772d8398a912c978fe9d4bd185d7396d	2026-12-25T12:59:44.438019+00:00	14593	10
+miracleyacchi-lab/open-math-research	main	bc1d81d8fc7d682cf829aa767a37f898dbeffad2	2026-12-25T12:59:44.438019+00:00	27297	24
+miracleyacchi-lab/open-math-research	rect-h2/structured-cofactor-stack-20261213	557f1902a6abe8b65d0a04b8dddeb3499d07e171	2026-12-25T12:59:44.438019+00:00	13162	10
+miracleyacchi-lab/open-math-research	rect-h2/structured-transfer-20261213	6c67e425f373d6ece6769879304bab30ed7a94b4	2026-12-25T12:59:44.438019+00:00	13170	10
+miracleyacchi-lab/open-math-research	rect-h3-eleven-core-20261218	44444ad2b37ab88b1f32330e544027de08c1e8cb	2026-12-25T12:59:44.438019+00:00	32227	27
+miracleyacchi-lab/open-math-research	research/g61-r-mobius-multislot-20261215	a557c7a3317a7e61f794edcbc141b3329ccf0f59	2026-12-25T12:59:44.438019+00:00	15810	10
+miracleyacchi-lab/open-math-research	research/g63-r-anchored-transfer-20261215	243b4afddf675cbdea3313934b9e47e9e3f6d748	2026-12-25T12:59:44.438019+00:00	15888	10
+miracleyacchi-lab/open-math-research	research/rect-h3-global-lean-plan-20261219	6f4aa71b6f7a7c006d8f39ef6253701849859e9d	2026-12-25T12:59:44.438019+00:00	78837	111
+miracleyacchi-lab/open-math-research	research/rect-h3-item4-lean-checkpoint-20261219	32066b278cf308f941c30ba94b67afad085b5cc6	2026-12-25T12:59:44.438019+00:00	39331	52
+miracleyacchi-lab/open-math-research	research/rect-h3-lean-foundations-20261216	9445f2db0e73e816ea7a2013cda402fdcaac96ba	2026-12-25T12:59:44.438019+00:00	16248	10
+miracleyacchi-lab/open-math-research	research/rect-h3-lean-wave36-verified	e5dfe39beff8dc30d6f167067a191bfbdb530c8e	2026-12-25T12:59:44.438019+00:00	37985	51
+miracleyacchi-lab/open-math-research	research/rect-h3-non-equality-20261215	250ff5bd457571789a7a969407d3b3bed12a0b3d	2026-12-25T12:59:44.438019+00:00	14156	10
